@@ -29,11 +29,11 @@ In non-diseased semesters, you'd just swing on by our offices if you needed some
 So for the time being, we've got a super-simple system in place that kind of simulates going to our office, seeing if we're there, and then getting in line for help:
 
 #### TL;DR Version
-
-1. First, look up the IA's availability for the day: [bit.ly/comp-help-availability](http://bit.ly/comp-help-availability-w21).
-2. When both **you and the IA you want to talk to** are available, fill out this form: [bit.ly/comp-help-form](https://bit.ly/comp-help-form).
-3. Then go to [bit.ly/comp-help-queue](https://bit.ly/comp-help-queue) to "wait in line".
-4. When your entry gets a Meet link, go to that link - it's talkin' time!
+ 
+> 1. First, look up the IA's availability for the day: [bit.ly/comp-help-availability](http://bit.ly/comp-help-availability-w21).
+> 2. When both **you and the IA you want to talk to** are available, fill out this form: [bit.ly/comp-help-form](https://bit.ly/comp-help-form).
+> 3. Then go to [bit.ly/comp-help-queue](https://bit.ly/comp-help-queue) to "wait in line".
+> 4. When your entry gets a Meet link, go to that link - it's talkin' time!
 
 #### Longer Version
 
