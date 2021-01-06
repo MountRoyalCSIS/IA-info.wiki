@@ -6,7 +6,7 @@ The department has two full-time Instructional Assistants (IAs) on staff to help
 
 ### Steve Kalmar
 
-![JP pic](https://github.com/MountRoyalCSIS/IA-info/blob/main/images/jpratt_120x120.png)   
+![JP pic](https://github.com/MountRoyalCSIS/IA-info/blob/main/images/skalmar_120x120.png)   
 
 **email**: skalmar@mtroyal.ca  
 **phone**: n/a  
