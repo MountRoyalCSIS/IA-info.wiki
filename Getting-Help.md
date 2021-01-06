@@ -1,4 +1,4 @@
-# Getting Help
+# Getting Help With Your Comp Courses
 
 The department has two full-time Instructional Assistants (IAs) on staff to help you out with your COMP courses, so don't hestiate to ask them for help if you're stuck on an assignment!
 
