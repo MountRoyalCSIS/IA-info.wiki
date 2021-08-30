@@ -6,33 +6,36 @@ The department has two full-time Instructional Assistants (IAs) on staff to help
 
 ### Steve Kalmar
 
-![JP pic](https://github.com/MountRoyalCSIS/IA-info/blob/main/images/skalmar_120x120.png)   
+![Steve pic](https://github.com/MountRoyalCSIS/IA-info/blob/main/images/skalmar_120x120.png)   
 
+**office**: B107A (the office sandwiched between B107 and B162)  
 **email**: skalmar@mtroyal.ca  
-**phone**: n/a  
+**phone**: 403.440.6023  
 **office hours**: [TBA](##)
 
 ### Jordan Pratt (_aka JP_)
 
 ![JP pic](https://github.com/MountRoyalCSIS/IA-info/blob/main/images/jpratt_120x120.png)   
 
-**office**: my chilly basement  
+***office**: B103A (the office sandwiched between B103 and B160)  
 **email**: jpratt@mtroyal.ca  
-**phone**: n/a  
-**office hours**: [my calendar](https://calendar.google.com/calendar/embed?src=jpratt%40mtroyal.ca&mode=week&ctz=America%2FEdmonton)
+**phone**: 403.440.6745  
+**office hours**: [my calendar](https://bit.ly/jp-sched)
 
 
 ## How To Ask For Help
 
-In non-diseased semesters, you'd just swing on by our offices if you needed some help...but THAT sure ain't happening for a while.
+There will be a mix of live and online help available for the fall semester.
 
-So for the time being, we've got a super-simple system in place that kind of simulates going to our office, seeing if we're there, and then getting in line for help:
+If you're looking for live help, just swing on by our offices when our calendars say we're available.
+
+If you're looking for online help, then things get a bit more complicated - but just a bit. Read on.
 
 #### TL;DR Version
  
 > 1. First, look up the IA's availability for the day: [bit.ly/comp-help-availability](http://bit.ly/comp-help-availability-w21).
 > 2. When both **you and the IA you want to talk to** are available, fill out this form: [bit.ly/comp-help-form](https://bit.ly/comp-help-form).
-> 3. Then go to [bit.ly/comp-help-queue](https://bit.ly/comp-help-queue) to "wait in line".
+> 3. Then go to [bit.ly/comp-help-queue](https://bit.ly/comp-help-queue) to "wait in line". **Keep in mind the IAs will be fielding live questions as well as monitoring the online queue for questions, so if they're not picking up right away, they are very likely helping someone in-person and will get to you as soon as they can.**)
 > 4. When your entry gets a Meet link, go to that link - it's talkin' time!
 
 #### Longer Version
