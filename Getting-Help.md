@@ -11,7 +11,7 @@ The department has two full-time Instructional Assistants (IAs) on staff to help
 **office**: B107A (the office sandwiched between B107 and B162)  
 **email**: skalmar@mtroyal.ca  
 **phone**: 403.440.6023  
-**office hours**: [TBA](##)
+**office hours**: [My calendar](https://bit.ly/skalmar_schedule)
 
 ### Jordan Pratt (_aka JP_)
 
