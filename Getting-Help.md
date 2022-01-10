@@ -20,7 +20,9 @@ The department has two full-time Instructional Assistants (IAs) on staff to help
 ***office**: B103A (the office sandwiched between B103 and B160)  
 **email**: jpratt@mtroyal.ca  
 **phone**: 403.440.6745  
-**office hours**: [my calendar](https://bit.ly/jp-sched)
+**office hours**:
+- [my Google calendar if you're logged in to your mtroyal Google account](https://bit.ly/jp-wint-2022-schedule)
+- [my webpage calendar if you're not](https://bit.ly/jp-wint-2022-schedule-webpage)
 
 
 ## How To Ask For Help
