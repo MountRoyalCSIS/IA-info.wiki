@@ -27,7 +27,7 @@ The department has two full-time Instructional Assistants (IAs) on staff to help
 
 ## How To Ask For Help
 
-There will be a mix of live and online help available for the fall semester.
+There will be a mix of live and online help available for the winter semester.
 
 If you're looking for live help, just swing on by our offices when our calendars say we're available.
 
